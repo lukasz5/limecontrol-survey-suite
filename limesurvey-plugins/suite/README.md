@@ -45,6 +45,8 @@ Ten sam build można uruchomić bez npm poleceniem `python3 limesurvey-plugins/s
 
 Pilotaż operacyjny wymaga zespołu prowadzącego sprzedaż i sklepu, który wyznaczy własne statusy dostawy i zwrotów. Po pierwszych zamówieniach sprawdź z nimi, czy opiekun znajduje następny kontakt, czy raport wskazuje konkretny wadliwy wariant i czy po prośbie klienta jedna osoba doprowadza sprawę do rozwiązania. W Shoper i Shopify pozostaje próba na autoryzowanych sklepach z ich faktycznymi uprawnieniami i sposobem rozliczania zwrotów. [Zakres połączeń i testów](../../commerce-connectors/README.md)
 
+`python3 native-run.py ARCHIWUM_LIMESURVEY --engine mariadb|postgres --php PHP` sam stawia jednorazowy LimeSurvey z oficjalnego archiwum, instaluje trzy ZIP-y i uruchamia testy CRM, Feedback i CRM Desk. 25 grudnia 2026 przeszły na LimeSurvey 7.16.0 z MariaDB i PostgreSQL.
+
 ### Sprawdzone konfiguracje wersji 0.1.0
 
 Poniższe testy instalacji LimeSurvey z 20 listopada 2026 używały fikcyjnych danych i PHP 8.3.28. W każdej konfiguracji wgrano w przeglądarce trzy osobne ZIP-y (CRM, Feedback i CRM Desk). Sprawdzono aktywację w bazie i zgodność plików z archiwum. Osobna instalacja przeszła aktualizację paczek z istniejącymi rekordami i import wszystkich siedmiu szablonów PL/EN.
